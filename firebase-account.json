@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "simnurse-1c609",
+  "private_key_id": "5ab5168c4483a94602c9e2ba37f09680e5d82a57",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCkgz/ne2gXS4TQ\n8M0D5MLT6fMID9YHsBHc3xqXHrICPAKMJYFSYeWgdsUO/EZMHcE8RmAK7VJtkwoq\ncp/YFHiMx09lFAksww2wfAD5faNINcciRj1XWZIzuxqYXrD6gbIYj5nhgkggut2t\nAJsBDsx7QKhYP+GyDIFq1DYc1E2srMYrMcP5QeyAZ9vRisrM4pdK+91DCjJ3ueIw\n0hxldVhSolzXCfin7OzMtnIewWsEbO17hc8+kELQ/LBtA59zqMWNlwUIK1u6WplU\nSl9VnTeoXa8P8P9M7LvAR+HqwkoYXWugcIMWfNc1d9HzJEovQHWJiHf+NQD6x6CO\nCZRStTI/AgMBAAECggEAEWVy/aqePGRhzum/zDXFvRH5VJ9paGu1H9rpyBQuClrH\n1tkPyU3ihyritgMgTePm71WZH16u1OPJHemmvyXpr31TXHgXa50pVpcY+p5PWg9H\nF6KU0aao9VZyPq2OCmy/j/r+GzYjJBmOimuiIyT/o4LtVP5VrUscPlc4F6lYQ2Dg\nOTuEfbt6hUhqm5d+TYREQm6WN4FfqEhxtaXgfnLXj7TViAbFkacXi+SoBab/eYNl\n3pEXLLzqc/p44cH8RoAZ6jITnRvBGEyMHx8+/Aydh8w14EvBzfuI9QcknmqDBlJl\njIlEuBawrskeaSJfl88m9g1YyEpoG4qy3lHb4G3KDQKBgQDfbaYCsSMoG+wi/cy+\nS+iJvTZ/aEPqiV9hdVPbicwz9K9vAnkamCAQqbrxy1KiEbadbdZxRR4D0d/mGCqE\nN0zLU8pzj9HWRQjluX4JbMpsayKnKJHBJnmseeJoz1yuiLn3mOzgICrnBK/F/180\nawTXPrXyDXzTvjLOWYEUfTxQdQKBgQC8ft5OulVeDACLKbKptSInQ0f0xocxoDjG\n5w+G2ndaUOUAAouAX1tWCf3AZ8LkfIV2xiPWAs0Rdar3DqYKtjqOWze+hhvJgxLz\nH3EurKtO7VnzCFFLUp+MxrD3fRxNcgWO5kTStMkqChaH2g4pja6XEB6bbZmrBnWK\n3gk75ZchYwKBgC/7Ih2N4NjqNinFi0SKlKOPyLZPs9YYLi2Fvr50ty+pKkuSomM9\nrBUn/geS/Gnll+vy/IxSpYF4fraxFeBS5+D6W425ovx60tBSp2hqvoXN9CElqzdp\nhdOuURrk/ShWIGm1o5j2D4CRFxZUIyPkn6OByhzzHI10WQDLY9b8lglJAoGAUwVJ\n4sD9EoQUxTZjY43M8iAXFD9QklHwT+K7Gvkj8lqI0h1M1gip0NZrtg+9bidOHUcd\nx4fKTHNYDqKcDUG/vq18euTUXkfl08E4d4dDmGq/4GP8ckF81mM41Hh9O7sJqavQ\nCkHoDCUPUVyAOlsV16EY6fo24XXh1Xz/8iqoCuMCgYBhTz5RLhC7IiWrQ0JM79K0\nV8ThnmXyGFdLSgvTy+Ae3qUuxewCnzflC7tLYaijwxNGiZnN+KaxtFgeSoc3ncsz\n1//ABAcgKWpTs1JIv8gEAULUZkLcDuz+/rZOI++vwSDlgVXSg9XM77xysy69B7+9\nosDAnpWtwf22XfzsjphD3Q==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-kqlhj@simnurse-1c609.iam.gserviceaccount.com",
+  "client_id": "115411520731208129512",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-kqlhj%40simnurse-1c609.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
